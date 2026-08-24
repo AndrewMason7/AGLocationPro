@@ -1,0 +1,9 @@
+Package: com.andrew.aglocationpro
+Name: AGLocationPro
+Depends: mobilesubstrate
+Version: 3.0.0
+Architecture: iphoneos-arm64
+Description: Professional Location Spoofing with Two-Finger Long Press trigger.
+Maintainer: Andrew
+Author: Andrew
+Section: Tweaks
